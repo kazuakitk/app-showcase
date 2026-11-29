@@ -110,5 +110,12 @@
     "icon_url": "https://play-lh.googleusercontent.com/vfQrygwdvXYbD4z1uajeTB3nR8WJ2-L8icEtNAbgzSq-84cgId42LTDaeKK_V8iRX62K2cFZLFbFeF6kCXu-ug=s100",
     "play_store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.keika_gyomu_kiroku",
     "package": "biz.kazutaka.keika_gyomu_kiroku"
+  },
+  {
+    "title": "宅建AI 2027",
+    "description": "3,000問超の演習をAI先生が解説。宅建試験の独学を支える問題集アプリ",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/88/d2/4588d293-dd98-6b80-e4a1-23907d411448/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+    "play_store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.takken",
+    "package": "biz.kazutaka.takken"
   }
 ]
