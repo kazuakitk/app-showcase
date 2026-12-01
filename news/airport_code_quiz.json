@@ -9,7 +9,6 @@
       "titleEn": "Meet Soratabi Web",
       "bodyEn": "Log the flights you have taken and watch your routes and countries fill a 3D globe. Works right in your browser.",
       "platforms": [
-        "ios",
         "android"
       ],
       "startAt": "2026-11-24",
