@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-01T23:51:47+00:00",
+ "generated_at": "2026-12-01T23:57:18+00:00",
  "genres": [
   {
    "id": "manabu",
@@ -1535,8 +1535,8 @@
     "en": "Soratabi"
    },
    "text": {
-    "ja": "乗ったフライトを記録すると、地球儀に航路と行った国が増えていきます",
-    "en": "Log your flights and watch routes and countries fill a globe"
+    "ja": "フライトを記録すると、地球儀に航路が増えていく",
+    "en": "Log your flights and fill a globe with routes"
    },
    "cta": {
     "ja": "ブラウザで開く",
