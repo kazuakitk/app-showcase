@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-01T23:57:18+00:00",
+ "generated_at": "2026-12-02T00:16:58+00:00",
  "genres": [
   {
    "id": "manabu",
@@ -785,6 +785,34 @@
    }
   },
   {
+   "id": "elfjar",
+   "genre": "asobu",
+   "title": {
+    "ja": "エルフの時間",
+    "en": "Elfling"
+   },
+   "subtitle": {
+    "ja": "見習いエルフと交換日記",
+    "en": "Journal with a Curious Elf"
+   },
+   "segments": [
+    "journal",
+    "game"
+   ],
+   "exclude_hosts": [],
+   "ios": {
+    "published": true,
+    "app_id": "6840237882",
+    "store_url": "https://apps.apple.com/jp/app/id6840237882",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/0f/bb/5f0fbbe5-6e4d-8ac8-3714-d5a848491077/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "rating": 0.0,
+    "rating_count": 0
+   },
+   "android": {
+    "published": false
+   }
+  },
+  {
    "id": "receiptorganizer",
    "genre": "kurashi",
    "title": {
@@ -1419,6 +1447,11 @@
    "tabiplan",
    "road_quiz",
    "trainquiz"
+  ],
+  "elfjar": [
+   "aidiary",
+   "aicontinental",
+   "curatorai"
   ],
   "receiptorganizer": [
    "aiisyoku",
