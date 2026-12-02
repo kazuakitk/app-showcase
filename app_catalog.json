@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-02T02:23:59+00:00",
+ "generated_at": "2026-12-02T09:25:13+00:00",
  "genres": [
   {
    "id": "manabu",
@@ -1381,7 +1381,7 @@
   "ainovel": [
    "aihistorygame",
    "aicontinental",
-   "aicounseling"
+   "elfjar"
   ],
   "aiessay": [
    "shukatsu",
@@ -1396,12 +1396,12 @@
   "aicontinental": [
    "aihistorygame",
    "ainovel",
-   "dungeonlang"
+   "elfjar"
   ],
   "aicounseling": [
    "ainovel",
    "aihistorygame",
-   "aicontinental"
+   "elfjar"
   ],
   "aibusiness": [
    "aicatchcopy",
@@ -1501,7 +1501,7 @@
   "curatorai": [
    "ainovel",
    "aihistorygame",
-   "tabiplan"
+   "elfjar"
   ],
   "hakamorireport": [
    "genba_report_ai",
