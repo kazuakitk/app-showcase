@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-16T22:58:12+00:00",
+ "generated_at": "2026-12-23T16:39:37+00:00",
  "genres": [
   {
    "id": "manabu",
@@ -52,15 +52,15 @@
     "published": true,
     "app_id": "6785962096",
     "store_url": "https://apps.apple.com/jp/app/id6785962096",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/73/17/c973179d-d107-e1b3-bc9e-02308f592f1d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/db/56/b2db5655-9382-6a46-4bc4-6a66cb3220e1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "rating": 4.6,
-    "rating_count": 22
+    "rating_count": 26
    },
    "android": {
     "published": true,
     "package": "biz.kazutaka.studycal",
     "store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.studycal",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/73/17/c973179d-d107-e1b3-bc9e-02308f592f1d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/db/56/b2db5655-9382-6a46-4bc4-6a66cb3220e1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
    }
   },
   {
@@ -393,15 +393,15 @@
     "published": true,
     "app_id": "6467877945",
     "store_url": "https://apps.apple.com/jp/app/id6467877945",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/84/b3/1084b379-6c1a-8dd5-a648-01d6d95b98cf/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/23/09/b123090b-95a3-34ae-4799-a4ea5ab2e161/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
     "rating": 4.4,
-    "rating_count": 171
+    "rating_count": 174
    },
    "android": {
     "published": true,
     "package": "biz.kazutaka.android.ainovel",
     "store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.android.ainovel",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/84/b3/1084b379-6c1a-8dd5-a648-01d6d95b98cf/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/23/09/b123090b-95a3-34ae-4799-a4ea5ab2e161/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
    }
   },
   {
@@ -455,7 +455,7 @@
     "published": true,
     "app_id": "6742843491",
     "store_url": "https://apps.apple.com/jp/app/id6742843491",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/16/fe/2616fea5-47cb-b0a0-360b-28682172e94f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/ab/f4/63abf44a-2f53-6aff-e6b9-6b073ee6cce4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "rating": 4.6,
     "rating_count": 25
    },
@@ -463,7 +463,7 @@
     "published": true,
     "package": "biz.kazutaka.android.aihistorygame",
     "store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.android.aihistorygame",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/16/fe/2616fea5-47cb-b0a0-360b-28682172e94f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/ab/f4/63abf44a-2f53-6aff-e6b9-6b073ee6cce4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
    }
   },
   {
@@ -486,7 +486,7 @@
     "published": true,
     "app_id": "6745148207",
     "store_url": "https://apps.apple.com/jp/app/id6745148207",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/15/13/df1513fc-899c-bde7-8dd8-2c5487df9088/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/92/52/1c9252f1-fe85-a0e9-4d10-b3e5efc09143/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "rating": 4.3,
     "rating_count": 52
    },
@@ -494,7 +494,7 @@
     "published": true,
     "package": "biz.kazutaka.android.aicontinental",
     "store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.android.aicontinental",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/15/13/df1513fc-899c-bde7-8dd8-2c5487df9088/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/92/52/1c9252f1-fe85-a0e9-4d10-b3e5efc09143/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
    }
   },
   {
@@ -686,7 +686,7 @@
     "published": true,
     "app_id": "6785523641",
     "store_url": "https://apps.apple.com/jp/app/id6785523641",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/7a/63/db7a632a-f26e-af1c-479e-979e0dddca66/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/33/18/14331837-05cb-c515-8c51-5614ef1fb84a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "rating": 5.0,
     "rating_count": 2
    },
@@ -694,7 +694,7 @@
     "published": true,
     "package": "biz.kazutaka.airportCodeQuiz",
     "store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.airportCodeQuiz",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/7a/63/db7a632a-f26e-af1c-479e-979e0dddca66/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/33/18/14331837-05cb-c515-8c51-5614ef1fb84a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
    }
   },
   {
@@ -804,7 +804,7 @@
     "published": true,
     "app_id": "6840237882",
     "store_url": "https://apps.apple.com/jp/app/id6840237882",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/e3/1c/09e31c3a-df53-beeb-f7a4-52aab927667f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/54/33/bd54334a-5403-4c7d-4819-9834873cf090/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "rating": 0.0,
     "rating_count": 0
    },
@@ -859,7 +859,7 @@
     "published": true,
     "app_id": "6796253918",
     "store_url": "https://apps.apple.com/jp/app/id6796253918",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/5a/48/135a48e2-aa49-4da1-b6cd-c89622d8a637/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/11/50/e21150c9-bee8-694f-dc52-e6d02b6f5f2e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "rating": 5.0,
     "rating_count": 1
    },
@@ -867,7 +867,7 @@
     "published": true,
     "package": "biz.kazutaka.property_price_mirror",
     "store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.property_price_mirror",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/5a/48/135a48e2-aa49-4da1-b6cd-c89622d8a637/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/11/50/e21150c9-bee8-694f-dc52-e6d02b6f5f2e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
    }
   },
   {
@@ -1306,7 +1306,7 @@
     "published": true,
     "app_id": "6832414891",
     "store_url": "https://apps.apple.com/jp/app/id6832414891",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/6f/68/cc6f685d-f146-c6fd-6785-27596bd42793/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/89/76/5c89767c-b41b-43b8-0810-6b559745e863/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "rating": 0.0,
     "rating_count": 0
    },
@@ -1665,6 +1665,56 @@
    },
    "text": {
     "ja": "宅建の「なぜ？」をAI先生が解説"
+   },
+   "cta": {
+    "ja": "ストアで見る"
+   },
+   "priority": 100
+  },
+  {
+   "id": "2026-12-ryokogyo",
+   "platforms": [
+    "ios"
+   ],
+   "hosts": [
+    "airport_code_quiz"
+   ],
+   "langs": [
+    "ja"
+   ],
+   "start": "2026-12-24",
+   "end": "2027-03-31",
+   "target_app": "ryokogyo_ai",
+   "title": {
+    "ja": "旅行業AI 2027"
+   },
+   "text": {
+    "ja": "旅行業務取扱管理者の「なぜ？」をAI先生が解説"
+   },
+   "cta": {
+    "ja": "ストアで見る"
+   },
+   "priority": 100
+  },
+  {
+   "id": "2026-12-onsen",
+   "platforms": [
+    "ios"
+   ],
+   "hosts": [
+    "road_quiz"
+   ],
+   "langs": [
+    "ja"
+   ],
+   "start": "2026-12-24",
+   "end": "2027-03-31",
+   "target_app": "jphotspring",
+   "title": {
+    "ja": "クイズ日本の温泉"
+   },
+   "text": {
+    "ja": "温泉地の場所を、地図のクイズで覚える"
    },
    "cta": {
     "ja": "ストアで見る"
