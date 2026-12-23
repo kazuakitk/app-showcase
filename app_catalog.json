@@ -1670,56 +1670,6 @@
     "ja": "ストアで見る"
    },
    "priority": 100
-  },
-  {
-   "id": "2026-12-ryokogyo",
-   "platforms": [
-    "ios"
-   ],
-   "hosts": [
-    "airport_code_quiz"
-   ],
-   "langs": [
-    "ja"
-   ],
-   "start": "2026-12-24",
-   "end": "2027-03-31",
-   "target_app": "ryokogyo_ai",
-   "title": {
-    "ja": "旅行業AI 2027"
-   },
-   "text": {
-    "ja": "旅行業務取扱管理者の「なぜ？」をAI先生が解説"
-   },
-   "cta": {
-    "ja": "ストアで見る"
-   },
-   "priority": 100
-  },
-  {
-   "id": "2026-12-onsen",
-   "platforms": [
-    "ios"
-   ],
-   "hosts": [
-    "road_quiz"
-   ],
-   "langs": [
-    "ja"
-   ],
-   "start": "2026-12-24",
-   "end": "2027-03-31",
-   "target_app": "jphotspring",
-   "title": {
-    "ja": "クイズ日本の温泉"
-   },
-   "text": {
-    "ja": "温泉地の場所を、地図のクイズで覚える"
-   },
-   "cta": {
-    "ja": "ストアで見る"
-   },
-   "priority": 100
   }
  ]
 }
