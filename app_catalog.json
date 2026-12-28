@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-28T07:05:21+00:00",
+ "generated_at": "2026-12-28T13:03:05+00:00",
  "genres": [
   {
    "id": "manabu",
@@ -128,8 +128,8 @@
    "id": "touhan",
    "genre": "manabu",
    "title": {
-    "ja": "登録販売者AI 2026",
-    "en": "Touhan AI 2026"
+    "ja": "登録販売者AI 2027",
+    "en": "Touhan AI 2027"
    },
    "subtitle": {
     "ja": "登録販売者試験の独学サポート",
@@ -156,8 +156,8 @@
    "id": "ryokogyo_ai",
    "genre": "manabu",
    "title": {
-    "ja": "旅行業AI 2026",
-    "en": "Ryokogyo AI 2026"
+    "ja": "旅行業AI 2027",
+    "en": "Ryokogyo AI 2027"
    },
    "subtitle": {
     "ja": "旅行業務取扱管理者の独学サポート",
@@ -1533,7 +1533,7 @@
   ],
   "calendar_studio": [
    "studycal",
-   "bookmarkwidget",
+   "aidiary",
    "tabiplan"
   ],
   "bookmarkwidget": [
