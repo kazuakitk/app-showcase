@@ -2,6 +2,17 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-30-survey",
+      "date": "2026-12-30",
+      "title": "アンケートのお願い（約1分）",
+      "body": "勉強カレンダーで次に何を作るかを、みなさんの声で決めたいと思っています。\n\n選んで答える質問が 4 つと、ご要望を自由に書ける欄（書かなくても大丈夫です）があります。名前やメールアドレスは聞きません。\n\n勉強の合間に、1 分ほどお時間をいただけるとうれしいです。1 月 15 日まで受け付けています。",
+      "important": true,
+      "startAt": "2026-12-30",
+      "endAt": "2027-01-15",
+      "linkUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdmYHbY7B6EKYJVr_vZthkmi5tb2pxh6kHkxviUm4Y5OJRb0A/viewform",
+      "linkLabel": "アンケートに答える"
+    },
+    {
       "id": "2026-11-20-share-fix",
       "date": "2026-11-20",
       "title": "「保護者と共有」が使えない不具合と修正版 1.2.22 のお知らせ",
