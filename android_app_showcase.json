@@ -117,5 +117,12 @@
     "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/88/d2/4588d293-dd98-6b80-e4a1-23907d411448/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
     "play_store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.takken",
     "package": "biz.kazutaka.takken"
+  },
+  {
+    "title": "壁に貼る服薬表、印刷して手書きで記録",
+    "description": "服薬表を壁に貼って、飲んだらペンでチェック。撮影すればアプリの記録になります！",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/03/cc/ab03cc79-2bac-8585-5130-449cae970c83/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "play_store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.fukuyaku_calendar",
+    "package": "biz.kazutaka.fukuyaku_calendar"
   }
 ]
