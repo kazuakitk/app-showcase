@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T01:56:25+00:00",
+ "generated_at": "2027-01-01T04:07:15+00:00",
  "genres": [
   {
    "id": "manabu",
@@ -398,6 +398,33 @@
     "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/41/8d/dd418dcb-4ed0-b60c-6962-f1804bbd33b0/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
     "rating": 4.7,
     "rating_count": 11
+   },
+   "android": {
+    "published": false
+   }
+  },
+  {
+   "id": "denken_kata",
+   "genre": "manabu",
+   "title": {
+    "ja": "電験三種 計算パターン",
+    "en": "Denken 3 Calc Patterns"
+   },
+   "subtitle": {
+    "ja": "電験三種の計算問題をパターンで反復",
+    "en": "Drill Denken 3 calculations by pattern"
+   },
+   "segments": [
+    "adult_learner"
+   ],
+   "exclude_hosts": [],
+   "ios": {
+    "published": true,
+    "app_id": "6853451785",
+    "store_url": "https://apps.apple.com/jp/app/id6853451785",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/a2/f9/12a2f951-3d0d-0dc9-1e4d-8311985934cd/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "rating": 0.0,
+    "rating_count": 0
    },
    "android": {
     "published": false
@@ -1419,7 +1446,8 @@
   "takken": [
    "studycal",
    "propertypricemirror",
-   "sumai_check"
+   "sumai_check",
+   "denken_kata"
   ],
   "touhan": [
    "takken",
@@ -1472,6 +1500,11 @@
    "ainovel",
    "aitalk",
    "elfjar"
+  ],
+  "denken_kata": [
+   "studycal",
+   "takken",
+   "touhan"
   ],
   "ainovel": [
    "aihistorygame",
