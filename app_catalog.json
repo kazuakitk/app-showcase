@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-29T22:34:45+00:00",
+ "generated_at": "2027-01-01T01:56:25+00:00",
  "genres": [
   {
    "id": "manabu",
@@ -199,7 +199,7 @@
     "published": true,
     "app_id": "6461420201",
     "store_url": "https://apps.apple.com/jp/app/id6461420201",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/c9/41/dbc94188-8145-ee98-6fdf-7222e2f22aa5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/41/a1/9a41a134-e08b-be04-7b7c-26fd7f2b540a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "rating": 4.3,
     "rating_count": 9
    },
@@ -226,7 +226,7 @@
     "published": true,
     "app_id": "6462388172",
     "store_url": "https://apps.apple.com/jp/app/id6462388172",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/c7/cb/a7c7cbea-28c7-6fb4-d3aa-7c3df3beb125/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/49/8f/44498f22-1b53-947d-9164-ec21012c6d02/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "rating": 4.4,
     "rating_count": 5
    },
@@ -339,7 +339,7 @@
     "published": true,
     "app_id": "6849556255",
     "store_url": "https://apps.apple.com/jp/app/id6849556255",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/d1/82/79d1820b-f77f-631c-be95-f0502590c67f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/d5/99/cfd5997d-1b66-13e2-53bc-938cefb3222f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "rating": 0.0,
     "rating_count": 0
    },
@@ -453,7 +453,7 @@
     "published": true,
     "app_id": "6466455974",
     "store_url": "https://apps.apple.com/jp/app/id6466455974",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/78/76/b87876ee-b19f-0c04-cb3f-c85dd9df0e68/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/5f/34/645f3448-c4e3-6143-42c9-e212e93871b6/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
     "rating": 4.7,
     "rating_count": 280
    },
@@ -461,7 +461,7 @@
     "published": true,
     "package": "biz.kazutaka.android.aiessay",
     "store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.android.aiessay",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/78/76/b87876ee-b19f-0c04-cb3f-c85dd9df0e68/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/5f/34/645f3448-c4e3-6143-42c9-e212e93871b6/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
    }
   },
   {
@@ -484,7 +484,7 @@
     "published": true,
     "app_id": "6742843491",
     "store_url": "https://apps.apple.com/jp/app/id6742843491",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/ab/f4/63abf44a-2f53-6aff-e6b9-6b073ee6cce4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/c9/8e/fbc98e47-24d2-da5e-b09f-2a4c774c513c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "rating": 4.6,
     "rating_count": 25
    },
@@ -492,7 +492,7 @@
     "published": true,
     "package": "biz.kazutaka.android.aihistorygame",
     "store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.android.aihistorygame",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/ab/f4/63abf44a-2f53-6aff-e6b9-6b073ee6cce4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/c9/8e/fbc98e47-24d2-da5e-b09f-2a4c774c513c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
    }
   },
   {
@@ -515,7 +515,7 @@
     "published": true,
     "app_id": "6745148207",
     "store_url": "https://apps.apple.com/jp/app/id6745148207",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3c/d6/c2/3cd6c2de-5f0c-a36f-49bb-ee1ceeee6b8e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/b5/c4/e4b5c448-38b5-f15d-ae29-6b7a0e4e8808/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "rating": 4.3,
     "rating_count": 52
    },
@@ -523,7 +523,7 @@
     "published": true,
     "package": "biz.kazutaka.android.aicontinental",
     "store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.android.aicontinental",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3c/d6/c2/3cd6c2de-5f0c-a36f-49bb-ee1ceeee6b8e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/b5/c4/e4b5c448-38b5-f15d-ae29-6b7a0e4e8808/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
    }
   },
   {
@@ -715,7 +715,7 @@
     "published": true,
     "app_id": "6785523641",
     "store_url": "https://apps.apple.com/jp/app/id6785523641",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/33/18/14331837-05cb-c515-8c51-5614ef1fb84a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/f6/2c/9cf62cf8-931c-8822-168b-95f42f403cd1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "rating": 5.0,
     "rating_count": 2
    },
@@ -723,7 +723,7 @@
     "published": true,
     "package": "biz.kazutaka.airportCodeQuiz",
     "store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.airportCodeQuiz",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/33/18/14331837-05cb-c515-8c51-5614ef1fb84a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/f6/2c/9cf62cf8-931c-8822-168b-95f42f403cd1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
    }
   },
   {
@@ -746,7 +746,7 @@
     "published": true,
     "app_id": "6808960762",
     "store_url": "https://apps.apple.com/jp/app/id6808960762",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/79/36/e67936d9-4747-a1c7-4cbe-d505967f9a18/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/84/d1/4984d1d4-b116-24f1-d62d-8eb6e4c2ad00/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
     "rating": 5.0,
     "rating_count": 2
    },
@@ -754,7 +754,7 @@
     "published": true,
     "package": "biz.kazutaka.road_quiz",
     "store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.road_quiz",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/79/36/e67936d9-4747-a1c7-4cbe-d505967f9a18/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/84/d1/4984d1d4-b116-24f1-d62d-8eb6e4c2ad00/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
    }
   },
   {
@@ -946,7 +946,7 @@
     "published": true,
     "app_id": "6814762570",
     "store_url": "https://apps.apple.com/jp/app/id6814762570",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/07/44/cc074451-f8e9-5733-a727-6895fbec1a84/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/4b/35/2e4b3572-3a96-342b-9b3c-58c9c289a877/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "rating": 0.0,
     "rating_count": 0
    },
@@ -954,7 +954,7 @@
     "published": true,
     "package": "biz.kazutaka.android.tabiplan",
     "store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.android.tabiplan",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/07/44/cc074451-f8e9-5733-a727-6895fbec1a84/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/4b/35/2e4b3572-3a96-342b-9b3c-58c9c289a877/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
    }
   },
   {
@@ -1196,7 +1196,7 @@
     "published": true,
     "app_id": "6816396331",
     "store_url": "https://apps.apple.com/jp/app/id6816396331",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/ae/12/e5ae126f-96e6-06e1-3616-2fc9101821d3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/fd/5f/54fd5f2b-2816-1291-6a80-07ad9f6b10b4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "rating": 5.0,
     "rating_count": 1
    },
@@ -1204,7 +1204,7 @@
     "published": true,
     "package": "biz.kazutaka.genba_report_ai",
     "store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.genba_report_ai",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/ae/12/e5ae126f-96e6-06e1-3616-2fc9101821d3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/fd/5f/54fd5f2b-2816-1291-6a80-07ad9f6b10b4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
    }
   },
   {
@@ -1255,7 +1255,7 @@
     "published": true,
     "app_id": "6819119677",
     "store_url": "https://apps.apple.com/jp/app/id6819119677",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/f0/be/38f0be71-1f99-d861-72ca-042c0f84f6ae/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/55/af/dc55af8d-7b11-e4f3-b7dd-92426b901914/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "rating": 0.0,
     "rating_count": 0
    },
@@ -1335,7 +1335,7 @@
     "published": true,
     "app_id": "6832414891",
     "store_url": "https://apps.apple.com/jp/app/id6832414891",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/65/8a/c6658a7b-e0d6-7b19-b722-5c09b4af8466/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/23/00/5a230047-dcce-7344-7a86-82eab7096b5b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "rating": 5.0,
     "rating_count": 1
    },
@@ -1368,7 +1368,10 @@
     "rating_count": 0
    },
    "android": {
-    "published": false
+    "published": true,
+    "package": "biz.kazutaka.fukuyaku_calendar",
+    "store_url": "https://play.google.com/store/apps/details?id=biz.kazutaka.fukuyaku_calendar",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/03/cc/ab03cc79-2bac-8585-5130-449cae970c83/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
    }
   },
   {
